@@ -5,7 +5,8 @@ import path from "path";
 // https://vitejs.dev/config/
 export default defineConfig(() => ({
   // GitHub Pages expects assets to be served from the repo path
-  base: "/personal-pitch-engine-main/",
+  // (use the GitHub repo name, e.g. https://<user>.github.io/<repo>/)
+  base: "/portfolio/",
   server: {
     host: "::",
     port: 8080,
