@@ -4,6 +4,8 @@ import path from "path";
 
 // https://vitejs.dev/config/
 export default defineConfig(() => ({
+  // GitHub Pages expects assets to be served from the repo path
+  base: "/personal-pitch-engine-main/",
   server: {
     host: "::",
     port: 8080,
@@ -13,5 +15,9 @@ export default defineConfig(() => ({
     alias: {
       "@": path.resolve(__dirname, "./src"),
     },
+  },
+  build: {
+    // Use `docs/` so GitHub Pages can serve the built output from main/docs
+    outDir: "docs",
   },
 }));
